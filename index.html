@@ -81,30 +81,28 @@
   <h1>Chính sách riêng tư</h1>
   <p class="updated">Cập nhật lần cuối: 01/08/2026</p>
 
+  <h2>Tóm tắt</h2>
   <p class="lead">Bài Tủ không thu thập dữ liệu của bạn. Không có tài khoản, không có đăng nhập, không có quảng cáo, không có công cụ phân tích. Chúng tôi không vận hành máy chủ nào lưu dữ liệu của bạn.</p>
-
   <h2>Dữ liệu của bạn nằm ở đâu</h2>
   <p>Danh sách bài hát, tông giọng, mức thuộc lời, nhãn dịp hát, tên bạn bè và lịch sử các buổi hát được lưu <strong>trên chính thiết bị của bạn</strong>.</p>
   <p>Nếu bạn đã đăng nhập iCloud, những dữ liệu đó cũng được đồng bộ giữa các thiết bị của bạn qua <strong>iCloud riêng của bạn</strong>, dùng CloudKit của Apple. Dữ liệu đó nằm trong tài khoản iCloud của bạn, không phải của chúng tôi — chúng tôi không truy cập được, không đọc được, và không có bản sao nào.</p>
   <p>Xoá ứng dụng là xoá dữ liệu trên máy đó. Để xoá cả bản trên iCloud, dùng <strong>Cài đặt → [tên bạn] → iCloud → Quản lý dung lượng tài khoản</strong>.</p>
-
   <h2>Ứng dụng gọi ra ngoài những đâu</h2>
-  <p>Đúng hai nơi, và chỉ khi bạn chủ động thao tác:</p>
+  <p>Đúng ba nơi, và chỉ khi bạn chủ động thao tác:</p>
   <p><strong>1. iTunes Search API (Apple)</strong> — khi bạn tìm một bài để thêm vào kho, hoặc nghe thử 30 giây. Chúng tôi gửi đi chuỗi bạn gõ. Không gửi kèm định danh của bạn hay của thiết bị.</p>
   <p><strong>2. LRCLIB (lrclib.net)</strong> — khi bạn mở phần lời của một bài. Chúng tôi gửi đi tên bài và tên ca sĩ. Không gửi kèm định danh của bạn hay của thiết bị.</p>
-  <p>Cả hai dịch vụ đều do bên thứ ba vận hành và có chính sách riêng của họ. Nếu bạn không dùng hai tính năng đó, ứng dụng không gọi mạng lần nào.</p>
-
+  <p><strong>3. ShazamKit (Apple)</strong> — khi bạn thu một đoạn ngân nga để tìm tên bài (màn &quot;Chưa biết&quot;), hoặc chạm &quot;Khớp lại&quot; trên một đoạn đã thu. Ứng dụng tạo một <strong>chữ ký âm thanh</strong> (một chuỗi số tóm tắt đặc điểm âm thanh, không phải file nghe lại được) từ đoạn thu ngay trên máy, rồi gửi ĐÚNG chữ ký đó cho Apple để đối chiếu. <strong>Bản thu gốc — file bạn nghe lại được trong màn &quot;Chưa biết&quot; — không được gửi đi; nó ở lại trên máy bạn</strong> (và đồng bộ qua iCloud riêng của bạn nếu bạn đã đăng nhập, như phần trên). ShazamKit trả về tên bài/ca sĩ nếu khớp được; không khớp được thì không có gì trả về, và đoạn thu vẫn được giữ lại trên máy để bạn tự đặt tên hoặc khớp lại sau.</p>
+  <p>Cả ba dịch vụ đều do Apple hoặc bên thứ ba vận hành và có chính sách riêng của họ. Nếu bạn không dùng ba tính năng đó, ứng dụng không gọi mạng lần nào.</p>
   <h2>Quyền hệ thống</h2>
-  <p>Bài Tủ không xin quyền micro, camera, vị trí, danh bạ, ảnh hay thông báo.</p>
-
+  <p>Bài Tủ xin quyền <strong>micro</strong> — dùng để thu lại đoạn bạn ngân nga khi không nhớ tên một bài (màn &quot;Chưa biết&quot;). Đoạn thu là một file âm thanh nằm trên máy bạn; nó không bao giờ được gửi ra ngoài dưới dạng file — xem mục &quot;ShazamKit&quot; ngay trên để biết chính xác thứ duy nhất rời khỏi máy khi bạn dùng tính năng này (một chữ ký âm thanh, không phải bản thu).</p>
+  <p>Bạn xoá được từng đoạn thu ở màn &quot;Chưa biết&quot; — <strong>trừ đoạn đã được ghi nhận là một lần hát của ai đó</strong>. Đoạn đó là một phần lịch sử buổi hát nên chỉ đổi tên được, không xoá được từ màn đó. Muốn xoá hẳn thì hiện phải xoá ứng dụng; đây là một hạn chế đã biết, không phải chủ ý, và sẽ được xử lý ở bản sau.</p>
+  <p>Ứng dụng không xin quyền camera, vị trí, danh bạ, ảnh hay thông báo.</p>
   <h2>Trẻ em</h2>
   <p>Ứng dụng không thu thập dữ liệu từ bất kỳ ai, kể cả trẻ em.</p>
-
   <h2>Thay đổi</h2>
   <p>Nếu chính sách này thay đổi, trang này được cập nhật kèm ngày mới ở đầu.</p>
-
   <h2>Liên hệ</h2>
-  <p>Mọi câu hỏi: mở một issue tại <a href="https://github.com/quynguyentuong/baitu-privacy/issues">kho lưu trữ của trang này</a>.</p>
+  <p>Mọi câu hỏi: mở một issue tại <a href="https://github.com/quynguyentuong/baitu-privacy/issues">https://github.com/quynguyentuong/baitu-privacy/issues</a>.</p>
 
   <footer>Bài Tủ — ứng dụng ghi nhớ bài hát karaoke. Miễn phí, không mua trong ứng dụng.</footer>
 </main>
