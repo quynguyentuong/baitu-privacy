@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Bài Tủ</title>
+<style>
+  :root {
+    --bg: #fbfbf9;
+    --fg: #1a1a1a;
+    --muted: #5c5c5c;
+    --rule: #e0ded8;
+    --accent: #b4123c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161c;
+      --fg: #ececec;
+      --muted: #9a9a9a;
+      --rule: #2a2d36;
+      --accent: #ff5f8f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 5rem;
+  }
+  .eyebrow {
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 .6rem;
+  }
+  h1 {
+    font-size: clamp(1.9rem, 1.4rem + 2vw, 2.6rem);
+    line-height: 1.15;
+    letter-spacing: -.02em;
+    margin: 0 0 .4rem;
+  }
+  .updated { color: var(--muted); font-size: .9rem; margin: 0 0 2.5rem; }
+  h2 {
+    font-size: 1.15rem;
+    letter-spacing: -.01em;
+    margin: 2.6rem 0 .7rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--rule);
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  p { margin: 0 0 1rem; }
+  strong { font-weight: 650; }
+  a { color: var(--accent); }
+  .lead {
+    font-size: 1.06rem;
+    border-left: 3px solid var(--accent);
+    padding-left: 1rem;
+    margin-bottom: 2rem;
+  }
+  footer {
+    margin-top: 3.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: .85rem;
+  }
+</style>
+<style>
+  .lang { font-size: .85rem; margin: 0 0 2.2rem; }
+  .lang a { text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">Bài Tủ</p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 5 August 2026</p>
+  <p class="lang"><a href="../">Tiếng Việt</a></p>
+
+  <h2>Summary</h2>
+  <p class="lead">Bài Tủ does not collect your data. There is no account, no sign-in, no ads, and no analytics. We do not run any server that stores your data.</p>
+  <h2>Where your data lives</h2>
+  <p>Your songs, keys, lyric-recall levels, occasion tags, friends' names and session history are stored <strong>on your own device</strong>.</p>
+  <p>If you are signed in to iCloud, that data also syncs between your devices through <strong>your own iCloud</strong>, using Apple's CloudKit. It sits in your iCloud account, not ours — we cannot reach it, cannot read it, and hold no copy.</p>
+  <p>Deleting the app deletes the data on that device. To remove the iCloud copy as well, use <strong>Settings → [your name] → iCloud → Manage Account Storage</strong>.</p>
+  <h2>Where the app reaches out</h2>
+  <p>Exactly three places, and only when you act:</p>
+  <p><strong>1. iTunes Search API (Apple)</strong> — when you search for a song to add, or play a 30-second preview. We send the text you typed. Nothing identifying you or your device is sent with it.</p>
+  <p><strong>2. LRCLIB (lrclib.net)</strong> — when you open the lyrics for a song. We send the song title and artist name. Nothing identifying you or your device is sent with it.</p>
+  <p><strong>3. ShazamKit (Apple)</strong> — when you record a clip to find out what a song is (the &quot;Unnamed&quot; screen), or tap &quot;Identify&quot; on a clip you already recorded. The app creates an <strong>audio signature</strong> (a numeric summary of the sound's characteristics, not a file anyone can listen to) from the recording on your device, then sends only that signature to Apple to match against. <strong>The recording itself — the file you can play back on the &quot;Unnamed&quot; screen — is not sent; it stays on your device</strong> (and syncs through your own iCloud if you are signed in, as described above). ShazamKit returns a song and artist name if it finds a match; if it does not, nothing comes back, and the clip stays on your device so you can name it yourself or try identifying it again later.</p>
+  <p>All three services are run by Apple or a third party and have their own policies. If you do not use those three features, the app never makes a network call.</p>
+  <h2>System permissions</h2>
+  <p>Bài Tủ asks for <strong>microphone</strong> access — used to record the clip when you can't place a song (the &quot;Unnamed&quot; screen). The recording is an audio file on your device; it is never sent anywhere as a file — see the ShazamKit section above for exactly what leaves your device when you use this feature (an audio signature, not the recording).</p>
+  <p>You can delete individual clips on the &quot;Unnamed&quot; screen — <strong>except a clip that has been logged as someone's performance</strong>. That clip is part of your session history, so from that screen it can only be renamed, not deleted. Removing it entirely currently requires deleting the app. This is a known limitation, not a deliberate choice, and it will be addressed in a later release.</p>
+  <p>The app does not ask for camera, location, contacts, photos or notifications.</p>
+  <h2>Children</h2>
+  <p>The app collects no data from anyone, children included.</p>
+  <h2>Changes</h2>
+  <p>If this policy changes, this page is updated with a new date at the top.</p>
+  <h2>Contact</h2>
+  <p>Any questions: open an issue at <a href="https://github.com/quynguyentuong/baitu-privacy/issues">https://github.com/quynguyentuong/baitu-privacy/issues</a>.</p>
+
+  <footer>Bài Tủ — an app for remembering the songs you can sing. Free, with no in-app purchases.</footer>
+</main>
+</body>
+</html>
